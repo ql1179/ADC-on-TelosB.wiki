@@ -8,5 +8,6 @@ OR
 
 `make TARGET=sky MOTES=/dev/ttyUSB0 hello-world.upload login nodeid=33`
 
+Find the attached file for Makefile.
 
 
