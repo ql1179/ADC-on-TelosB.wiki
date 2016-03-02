@@ -3,9 +3,7 @@ define SENSORS_ACTIVATE(sensor) (sensor).configure(SENSORS_ACTIVE, 1)
 
 define SENSORS_DEACTIVATE(sensor) (sensor).configure(SENSORS_ACTIVE, 0) 
 
-define SENSORS_SENSOR(name, type, value, configure, status)  \
-
-const struct sensors_sensor name = { type, value, configure, status }
+define SENSORS_SENSOR(name, type, value, configure, status)  const struct sensors_sensor name = { type, value, configure, status }
 
 
 struct sensors_sensor {
