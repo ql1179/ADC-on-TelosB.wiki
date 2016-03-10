@@ -1,1 +1,9 @@
-Welcome to the ADC-on-TelosB wiki!
+Read order:
+
+Installation
+
+Burn
+
+Read sensor data
+
+Store/Output sensor data
