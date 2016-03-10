@@ -1,8 +1,8 @@
 Read order:
 
-Installation
+Installation of Contiki
 
-Burn
+Burn a program
 
 Read sensor data
 
