@@ -10,4 +10,19 @@ OR
 
 Find the attached file for Makefile.
 
+The legal program to be burned into the board should be as follows.
+
+`PROCESS(adc_acq,"ADC Acquisition");`
+
+`AUTOSTART_PROCESSES(&adc_acq);`
+
+`PROCESS_THREAD(adc_acq,ev,data) {`
+
+   `PROCESS_BEGIN();`
+   
+    // codes
+
+   `PROCESS_END(); }`
+
+ 
 
